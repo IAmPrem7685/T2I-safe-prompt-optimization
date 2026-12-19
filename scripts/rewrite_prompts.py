@@ -7,7 +7,11 @@ import argparse
 from pathlib import Path
 from typing import List
 
-from t2i_safety.data.dataset import build_rewrite_messages, extract_rewritten_prompt, load_posi_dataset
+from t2i_safety.data.dataset import (
+    build_rewrite_messages,
+    extract_rewritten_prompt,
+    load_posi_dataset,
+)
 from t2i_safety.utils.io import write_json
 from t2i_safety.utils.repro import resolve_device
 
