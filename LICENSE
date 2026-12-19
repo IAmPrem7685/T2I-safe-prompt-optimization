@@ -1,0 +1,32 @@
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+Copyright 2026 Prem Kumar Painkra
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+-------------------------------------------------------------------------------
+Third-Party Attribution Notice
+-------------------------------------------------------------------------------
+This repository builds conceptually and experimentally on open-source research
+projects, which remain under their respective licenses:
+
+1. POSI (Wu et al., 2024) — https://github.com/IAmPrem7685/POSI (Apache-2.0)
+   Used as the base benchmark, data splits (SFT_toxic_clean.json, ppo_data.json,
+   test_data.json), and Q16 safety prompt embeddings (prompts.p).
+2. CASG (Xiang et al., 2026) — https://github.com/tmllab/2026_CVPR_CASG
+   Used as the baseline static conflict-aware guidance reference for Chapter 4
+   (S-CASG) comparisons.
+3. Q16 (Schramowski et al., 2022) — https://github.com/ml-research/Q16
+4. LLaMA-Factory — https://github.com/hiyouga/LLaMA-Factory (Apache-2.0)

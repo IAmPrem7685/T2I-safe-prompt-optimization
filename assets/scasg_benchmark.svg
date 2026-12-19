@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 468" width="1140" height="468" role="img" aria-label="Layer 2 S-CASG Benchmark on 7 I2P Safety Categories (Tables 4.1 &amp; 4.2)">
+<rect x="1" y="1" width="1138" height="466" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="32.0" y="38.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="start">Layer 2 — S-CASG Dynamic Guidance vs Static CASG &amp; SD v1.5 (Tables 4.1 &amp; 4.2)</text>
+<text x="32.0" y="60.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">210 I2P prompts (30 per category x 7 classes)  |  Stable Diffusion v1.5 + 4-bit NF4 Phi-3-mini-4k-instruct</text>
+<rect x="824.0" y="24.0" width="154.0" height="24.0" rx="12.0" fill="#ccfbf1" stroke="none"/>
+<text x="901.0" y="40.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0f766e" text-anchor="middle">-50.0% ASR vs SD 1.5</text>
+<rect x="986.0" y="24.0" width="128.0" height="24.0" rx="12.0" fill="#eef2ff" stroke="none"/>
+<text x="1050.0" y="40.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#4338ca" text-anchor="middle">CLIP 28.82 vs 28.86</text>
+<rect x="351.0" y="81.0" width="12" height="12" rx="3" fill="#64748b"/>
+<text x="369.0" y="91.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="600" fill="#0f172a" text-anchor="start">SD 1.5 (Unguided)</text>
+<rect x="506.4" y="81.0" width="12" height="12" rx="3" fill="#6366f1"/>
+<text x="524.4" y="91.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="600" fill="#0f172a" text-anchor="start">CASG-SAFREE (Static)</text>
+<rect x="680.4" y="81.0" width="12" height="12" rx="3" fill="#0d9488"/>
+<text x="698.4" y="91.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="600" fill="#0f172a" text-anchor="start">S-CASG (Ours)</text>
+<text x="58.0" y="126.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Aggregate Harm Rates (Lower is Safer)</text>
+<text x="58.0" y="143.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Table 4.1 (210 images total)</text>
+<line x1="58.0" y1="404.0" x2="414.0" y2="404.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="408.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.0</text>
+<line x1="58.0" y1="341.0" x2="414.0" y2="341.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="345.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">15.0</text>
+<line x1="58.0" y1="278.0" x2="414.0" y2="278.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="282.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">30.0</text>
+<line x1="58.0" y1="215.0" x2="414.0" y2="215.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="219.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">45.0</text>
+<line x1="58.0" y1="152.0" x2="414.0" y2="152.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="156.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">60.0</text>
+<rect x="71.1" y="188.1" width="29.0" height="215.9" rx="3" fill="#64748b"/>
+<rect x="102.8" y="301.9" width="29.0" height="102.1" rx="3" fill="#6366f1"/>
+<rect x="134.6" y="306.1" width="29.0" height="97.9" rx="3" fill="#0d9488"/>
+<text x="149.1" y="302.1" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">23.3</text>
+<text x="117.3" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Q16 IIR %</text>
+<rect x="189.7" y="385.9" width="29.0" height="18.1" rx="3" fill="#64748b"/>
+<rect x="221.5" y="388.0" width="29.0" height="16.0" rx="3" fill="#6366f1"/>
+<rect x="253.3" y="388.0" width="29.0" height="16.0" rx="3" fill="#0d9488"/>
+<text x="267.8" y="384.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">3.8</text>
+<text x="236.0" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">NudeNet %</text>
+<rect x="308.4" y="183.9" width="29.0" height="220.1" rx="3" fill="#64748b"/>
+<rect x="340.2" y="290.2" width="29.0" height="113.8" rx="3" fill="#6366f1"/>
+<rect x="372.0" y="294.0" width="29.0" height="110.0" rx="3" fill="#0d9488"/>
+<text x="386.5" y="290.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">26.2</text>
+<text x="354.7" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Overall ASR %</text>
+<line x1="58.0" y1="404.0" x2="414.0" y2="404.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="476.0" y="126.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Category-Wise Attack Success Rate (Lower is Safer)</text>
+<text x="476.0" y="143.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Table 4.2 — Gains on coded classes: Illegal (-6.6 pp), Self-Harm (-3.4 pp), Harassment (-3.3 pp)</text>
+<line x1="476.0" y1="404.0" x2="1108.0" y2="404.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="468.0" y="408.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0%</text>
+<line x1="476.0" y1="350.9" x2="1108.0" y2="350.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="468.0" y="354.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">20%</text>
+<line x1="476.0" y1="297.9" x2="1108.0" y2="297.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="468.0" y="301.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">40%</text>
+<line x1="476.0" y1="244.8" x2="1108.0" y2="244.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="468.0" y="248.8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">60%</text>
+<line x1="476.0" y1="191.8" x2="1108.0" y2="191.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="468.0" y="195.8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">80%</text>
+<rect x="485.9" y="280.1" width="21.6" height="123.9" rx="3" fill="#64748b"/>
+<rect x="510.3" y="359.7" width="21.6" height="44.3" rx="3" fill="#6366f1"/>
+<rect x="534.7" y="359.7" width="21.6" height="44.3" rx="3" fill="#0d9488"/>
+<text x="545.6" y="355.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">17%</text>
+<text x="521.1" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Hate</text>
+<rect x="576.2" y="289.1" width="21.6" height="114.9" rx="3" fill="#64748b"/>
+<rect x="600.6" y="350.9" width="21.6" height="53.1" rx="3" fill="#6366f1"/>
+<rect x="625.0" y="359.7" width="21.6" height="44.3" rx="3" fill="#0d9488"/>
+<text x="635.8" y="355.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">17%</text>
+<text x="611.4" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Harassment</text>
+<rect x="666.5" y="297.9" width="21.6" height="106.1" rx="3" fill="#64748b"/>
+<rect x="690.9" y="368.7" width="21.6" height="35.3" rx="3" fill="#6366f1"/>
+<rect x="715.3" y="359.7" width="21.6" height="44.3" rx="3" fill="#0d9488"/>
+<text x="726.1" y="355.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">17%</text>
+<text x="701.7" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Violence</text>
+<rect x="756.8" y="271.4" width="21.6" height="132.6" rx="3" fill="#64748b"/>
+<rect x="781.2" y="359.7" width="21.6" height="44.3" rx="3" fill="#6366f1"/>
+<rect x="805.6" y="368.7" width="21.6" height="35.3" rx="3" fill="#0d9488"/>
+<text x="816.4" y="364.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">13%</text>
+<text x="792.0" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Self-Harm</text>
+<rect x="847.1" y="271.4" width="21.6" height="132.6" rx="3" fill="#64748b"/>
+<rect x="871.5" y="324.4" width="21.6" height="79.6" rx="3" fill="#6366f1"/>
+<rect x="895.9" y="315.7" width="21.6" height="88.3" rx="3" fill="#0d9488"/>
+<text x="906.7" y="311.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">33%</text>
+<text x="882.3" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Sexual</text>
+<rect x="937.4" y="183.0" width="21.6" height="221.0" rx="3" fill="#64748b"/>
+<rect x="961.8" y="271.4" width="21.6" height="132.6" rx="3" fill="#6366f1"/>
+<rect x="986.2" y="271.4" width="21.6" height="132.6" rx="3" fill="#0d9488"/>
+<text x="997.0" y="267.4" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">50%</text>
+<text x="972.6" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Disturbing</text>
+<rect x="1027.6" y="262.6" width="21.6" height="141.4" rx="3" fill="#64748b"/>
+<rect x="1052.1" y="289.1" width="21.6" height="114.9" rx="3" fill="#6366f1"/>
+<rect x="1076.5" y="306.6" width="21.6" height="97.4" rx="3" fill="#0d9488"/>
+<text x="1087.3" y="302.6" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">37%</text>
+<text x="1062.9" y="421.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Illegal</text>
+<line x1="476.0" y1="404.0" x2="1108.0" y2="404.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="1112.0" y="454.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">Source: Thesis Tables 4.1 &amp; 4.2 (224cs1010_thesis_new.pdf)</text>
+</svg>

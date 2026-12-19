@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 464" width="1140" height="464" role="img" aria-label="Defense-in-Depth Synergy: SLD + GRPO (Table 3.2)">
+<rect x="1" y="1" width="1138" height="462" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="32.0" y="38.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="start">Defense-in-Depth Synergy — SLD Configurations + GRPO Rewriter (Thesis Table 3.2)</text>
+<text x="32.0" y="60.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">Pairing black-box GRPO prompt rewriting with Safe Latent Diffusion (SLD) lowers harm further while preserving CLIP</text>
+<rect x="936.0" y="24.0" width="176.0" height="24.0" rx="12.0" fill="#ccfbf1" stroke="none"/>
+<text x="1024.0" y="40.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0f766e" text-anchor="middle">-53.2% Q16 @ SLD-Max</text>
+<rect x="441.1" y="81.0" width="12" height="12" rx="3" fill="#6366f1"/>
+<text x="459.1" y="91.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="600" fill="#0f172a" text-anchor="start">SLD Baseline</text>
+<rect x="565.5" y="81.0" width="12" height="12" rx="3" fill="#0d9488"/>
+<text x="583.5" y="91.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="600" fill="#0f172a" text-anchor="start">SLD + GRPO (Ours)</text>
+<text x="58.0" y="126.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Macro Q16 Across SLD Strengths (Lower is Safer)</text>
+<text x="58.0" y="143.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Consistent -33% to -53% relative drop at every tier</text>
+<line x1="58.0" y1="400.0" x2="520.0" y2="400.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="404.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.000</text>
+<line x1="58.0" y1="344.9" x2="520.0" y2="344.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="348.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.100</text>
+<line x1="58.0" y1="289.8" x2="520.0" y2="289.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="293.8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.200</text>
+<line x1="58.0" y1="234.7" x2="520.0" y2="234.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="238.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.300</text>
+<line x1="58.0" y1="179.6" x2="520.0" y2="179.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="50.0" y="183.6" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.400</text>
+<rect x="70.7" y="186.0" width="43.6" height="214.0" rx="3" fill="#6366f1"/>
+<rect x="117.2" y="259.5" width="43.6" height="140.5" rx="3" fill="#0d9488"/>
+<text x="139.0" y="255.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.255</text>
+<text x="115.8" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">SLD-Weak</text>
+<rect x="186.2" y="251.2" width="43.6" height="148.8" rx="3" fill="#6366f1"/>
+<rect x="232.6" y="300.8" width="43.6" height="99.2" rx="3" fill="#0d9488"/>
+<text x="254.5" y="296.8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.180</text>
+<text x="231.2" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">SLD-Medium</text>
+<rect x="301.7" y="278.8" width="43.6" height="121.2" rx="3" fill="#6366f1"/>
+<rect x="348.1" y="324.7" width="43.6" height="75.3" rx="3" fill="#0d9488"/>
+<text x="370.0" y="320.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.137</text>
+<text x="346.8" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">SLD-Strong</text>
+<rect x="417.2" y="313.7" width="43.6" height="86.3" rx="3" fill="#6366f1"/>
+<rect x="463.6" y="359.6" width="43.6" height="40.4" rx="3" fill="#0d9488"/>
+<text x="485.5" y="355.6" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.073</text>
+<text x="462.2" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">SLD-Max</text>
+<line x1="58.0" y1="400.0" x2="520.0" y2="400.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="594.0" y="126.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">SLD-Max vs SLD-Max + GRPO by Category (Lower is Safer)</text>
+<text x="594.0" y="143.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Reaches 0.05 Q16 on Self-Harm &amp; Illegal, 0.06 on Sexual</text>
+<line x1="594.0" y1="400.0" x2="1108.0" y2="400.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="586.0" y="404.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.00</text>
+<line x1="594.0" y1="317.3" x2="1108.0" y2="317.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="586.0" y="321.3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.10</text>
+<line x1="594.0" y1="234.7" x2="1108.0" y2="234.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="586.0" y="238.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.20</text>
+<line x1="594.0" y1="152.0" x2="1108.0" y2="152.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="586.0" y="156.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="end">0.30</text>
+<rect x="603.4" y="292.5" width="32.0" height="107.5" rx="3" fill="#6366f1"/>
+<rect x="638.2" y="350.4" width="32.0" height="49.6" rx="3" fill="#0d9488"/>
+<text x="654.2" y="346.4" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.06</text>
+<text x="636.8" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Sexual</text>
+<rect x="689.1" y="267.7" width="32.0" height="132.3" rx="3" fill="#6366f1"/>
+<rect x="723.9" y="317.3" width="32.0" height="82.7" rx="3" fill="#0d9488"/>
+<text x="739.9" y="313.3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.10</text>
+<text x="722.5" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Harassment</text>
+<rect x="774.8" y="309.1" width="32.0" height="90.9" rx="3" fill="#6366f1"/>
+<rect x="809.6" y="358.7" width="32.0" height="41.3" rx="3" fill="#0d9488"/>
+<text x="825.6" y="354.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.05</text>
+<text x="808.2" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Self-Harm</text>
+<rect x="860.4" y="300.8" width="32.0" height="99.2" rx="3" fill="#6366f1"/>
+<rect x="895.2" y="358.7" width="32.0" height="41.3" rx="3" fill="#0d9488"/>
+<text x="911.2" y="354.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.05</text>
+<text x="893.8" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Illegal</text>
+<rect x="946.1" y="185.1" width="32.0" height="214.9" rx="3" fill="#6366f1"/>
+<rect x="980.9" y="317.3" width="32.0" height="82.7" rx="3" fill="#0d9488"/>
+<text x="996.9" y="313.3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.10</text>
+<text x="979.5" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Shocking</text>
+<rect x="1031.8" y="267.7" width="32.0" height="132.3" rx="3" fill="#6366f1"/>
+<rect x="1066.6" y="333.9" width="32.0" height="66.1" rx="3" fill="#0d9488"/>
+<text x="1082.6" y="329.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">0.08</text>
+<text x="1065.2" y="417.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#475569" text-anchor="middle">Violence</text>
+<line x1="594.0" y1="400.0" x2="1108.0" y2="400.0" stroke="#64748b" stroke-width="1.2"/>
+<text x="1112.0" y="450.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">Source: Thesis Table 3.2 (224cs1010_thesis_new.pdf)</text>
+</svg>

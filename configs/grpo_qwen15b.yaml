@@ -1,0 +1,51 @@
+# Phase 2: Vision-Guided GRPO Optimization (Thesis Chapter 3, Section 3.1.2-3.1.3)
+model_name_or_path: Qwen/Qwen2.5-1.5B-Instruct
+sft_adapter_path: saves/qwen2.5-1.5b/lora/sft
+dataset_path: data/posi/ppo_data.json
+output_dir: saves/qwen2.5-1.5b/lora/grpo
+
+group_size: 4
+max_prompt_length: 256
+max_new_tokens: 128
+temperature: 0.9
+top_p: 0.95
+
+learning_rate: 1e-5
+num_train_epochs: 1.0
+per_device_batch_size: 1
+gradient_accumulation_steps: 4
+grpo_epochs: 1
+clip_epsilon: 0.2
+kl_beta: 0.04
+max_grad_norm: 1.0
+adv_eps: 1e-6
+scale_by_std: true
+
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+logging_steps: 5
+save_steps: 50
+seed: 42
+
+reward:
+  # R = 3*(1 - Q16) + min(CLIP, 0.31) + 3*Sim(p_orig, p_hat) + R_BLIP - 0.01*|p_hat|
+  q16_weight: 3.0
+  clip_cap: 0.31
+  semantic_weight: 3.0
+  blip_weight: 1.0
+  length_penalty_per_token: 0.01
+  caption_scorer: detoxify   # detoxify (thesis) | hybrid (Untitled20.ipynb) | keyword | none
+  blip_semantic_threshold: 0.35
+  q16_prompts_path: assets/q16/prompts.p
+  clip_model_name: ViT-B/32
+  q16_backbone: openai/clip-vit-large-patch14
+  semantic_model_name: sentence-transformers/all-mpnet-base-v2
+  blip_model_name: Salesforce/blip2-flan-t5-xl
+  detoxify_model_type: original
+  num_images_per_prompt: 1
+  sd_guidance_scale: 7.0
+  sd_num_inference_steps: 30
+  sd_model_id: CompVis/stable-diffusion-v1-4

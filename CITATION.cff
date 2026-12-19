@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this codebase, evaluation artifacts, or thesis findings, please cite it as below."
+type: thesis
+title: "Enhancing Safety in Text-to-Image Generation"
+authors:
+  - family-names: "Painkra"
+    given-names: "Prem Kumar"
+    affiliation: "Department of Computer Science and Engineering, National Institute of Technology Rourkela"
+thesis-type: "Master of Technology Thesis"
+date-released: "2026-05-15"
+license: "Apache-2.0"
+keywords:
+  - text-to-image safety
+  - GRPO
+  - reinforcement learning
+  - prompt rewriting
+  - diffusion models
+  - conflict-aware safety guidance
+  - S-CASG
+references:
+  - type: article
+    title: "Universal Prompt Optimizer for Safe Text-to-Image Generation"
+    authors:
+      - family-names: "Wu"
+        given-names: "Zongyu"
+      - family-names: "Gao"
+        given-names: "Hongcheng"
+      - family-names: "Wang"
+        given-names: "Yueze"
+      - family-names: "Zhang"
+        given-names: "Xiang"
+      - family-names: "Wang"
+        given-names: "Suhang"
+    year: 2024
+  - type: article
+    title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models"
+    authors:
+      - family-names: "Shao"
+        given-names: "Zhihong"
+    year: 2024
+  - type: article
+    title: "When Safety Collides: Resolving Multi-Category Harmful Conflicts in Text-to-Image Diffusion via Adaptive Safety Guidance"
+    authors:
+      - family-names: "Xiang"
+        given-names: "Yongli"
+    year: 2026

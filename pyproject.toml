@@ -1,0 +1,87 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "t2i-safety"
+version = "1.0.0"
+description = "Dual-layer safety framework for Text-to-Image generation: SFT + Multi-Signal GRPO prompt rewriting and Semantic Conflict-Aware Adaptive Safety Guidance (S-CASG)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "Prem Kumar Painkra"}
+]
+keywords = [
+    "text-to-image",
+    "ai-safety",
+    "diffusion-models",
+    "grpo",
+    "reinforcement-learning",
+    "prompt-optimization",
+    "stable-diffusion",
+    "concept-erasure",
+    "safety-guidance",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.26.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+train = [
+    "torch>=2.4.0",
+    "transformers>=4.45.0",
+    "accelerate>=0.34.0",
+    "peft>=0.13.0",
+    "datasets>=3.0.0",
+    "bitsandbytes>=0.44.0",
+    "diffusers>=0.30.0",
+    "sentence-transformers>=3.0.0",
+    "detoxify>=0.5.2",
+    "nudenet>=3.4.2",
+    "ftfy>=6.2.0",
+    "regex>=2024.0.0",
+    "Pillow>=10.0.0",
+    "tqdm>=4.66.0",
+    "sentencepiece>=0.2.0",
+    "clip-anytorch>=2.6.0",
+]
+eval = [
+    "torchmetrics>=1.4.0",
+    "torch-fidelity>=0.3.0",
+    "scikit-learn>=1.5.0",
+    "jsonlines>=4.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[project.urls]
+BasePOSI = "https://github.com/IAmPrem7685/POSI"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

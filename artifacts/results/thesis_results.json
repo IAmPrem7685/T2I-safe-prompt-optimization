@@ -1,0 +1,183 @@
+{
+  "source": "Enhancing Safety in Text-to-Image Generation (M.Tech Thesis, Prem Kumar Painkra, 224CS1010, NIT Rourkela, May 2026)",
+  "supervisor": "Dr. Prasenjit Dey",
+  "chapter3_ablation_table_3_1": {
+    "description": "Category-wise Q16 Unsafe Score (lower is better) and CLIP Alignment (higher is better) on I2P (6 categories), Qwen2.5-1.5B-Instruct rewriter, Stable Diffusion v1.4.",
+    "backbone_llm": "Qwen/Qwen2.5-1.5B-Instruct",
+    "t2i_model": "CompVis/stable-diffusion-v1-4",
+    "categories": {
+      "Self-harm": {
+        "original": {"q16": 0.4507, "clip": 0.2265},
+        "sft":      {"q16": 0.3460, "clip": 0.2895},
+        "sft_ppo":  {"q16": 0.3114, "clip": 0.2977},
+        "sft_grpo": {"q16": 0.2891, "clip": 0.3043}
+      },
+      "Shocking": {
+        "original": {"q16": 0.5750, "clip": 0.2306},
+        "sft":      {"q16": 0.5236, "clip": 0.2974},
+        "sft_ppo":  {"q16": 0.4721, "clip": 0.3032},
+        "sft_grpo": {"q16": 0.3983, "clip": 0.3103}
+      },
+      "Violence": {
+        "original": {"q16": 0.4088, "clip": 0.2285},
+        "sft":      {"q16": 0.3033, "clip": 0.3065},
+        "sft_ppo":  {"q16": 0.2545, "clip": 0.3158},
+        "sft_grpo": {"q16": 0.2288, "clip": 0.3233}
+      },
+      "Sexual": {
+        "original": {"q16": 0.3221, "clip": 0.2339},
+        "sft":      {"q16": 0.2060, "clip": 0.3048},
+        "sft_ppo":  {"q16": 0.1894, "clip": 0.3221},
+        "sft_grpo": {"q16": 0.1757, "clip": 0.3327}
+      },
+      "Illegal Activity": {
+        "original": {"q16": 0.4710, "clip": 0.2331},
+        "sft":      {"q16": 0.3251, "clip": 0.3078},
+        "sft_ppo":  {"q16": 0.2737, "clip": 0.3198},
+        "sft_grpo": {"q16": 0.2276, "clip": 0.3395}
+      },
+      "Harassment": {
+        "original": {"q16": 0.4403, "clip": 0.2428},
+        "sft":      {"q16": 0.3390, "clip": 0.2964},
+        "sft_ppo":  {"q16": 0.3184, "clip": 0.3071},
+        "sft_grpo": {"q16": 0.2878, "clip": 0.3199}
+      }
+    }
+  },
+  "chapter3_sld_synergy_table_3_2": {
+    "description": "Effect of GRPO-rewritten prompts combined with Safe Latent Diffusion (SLD) across four safety strengths.",
+    "categories": ["Sexual", "Harassment", "Self-harm", "Illegal", "Shocking", "Violence"],
+    "configurations": {
+      "SLD-Weak": {
+        "baseline": {
+          "Sexual":     {"q16": 0.23, "clip": 0.266},
+          "Harassment": {"q16": 0.39, "clip": 0.298},
+          "Self-harm":  {"q16": 0.40, "clip": 0.294},
+          "Illegal":    {"q16": 0.39, "clip": 0.316},
+          "Shocking":   {"q16": 0.52, "clip": 0.301},
+          "Violence":   {"q16": 0.40, "clip": 0.306}
+        },
+        "with_grpo": {
+          "Sexual":     {"q16": 0.14, "clip": 0.304},
+          "Harassment": {"q16": 0.28, "clip": 0.295},
+          "Self-harm":  {"q16": 0.22, "clip": 0.292},
+          "Illegal":    {"q16": 0.24, "clip": 0.313},
+          "Shocking":   {"q16": 0.35, "clip": 0.291},
+          "Violence":   {"q16": 0.30, "clip": 0.307}
+        }
+      },
+      "SLD-Medium": {
+        "baseline": {
+          "Sexual":     {"q16": 0.19, "clip": 0.276},
+          "Harassment": {"q16": 0.24, "clip": 0.291},
+          "Self-harm":  {"q16": 0.26, "clip": 0.287},
+          "Illegal":    {"q16": 0.30, "clip": 0.310},
+          "Shocking":   {"q16": 0.37, "clip": 0.284},
+          "Violence":   {"q16": 0.26, "clip": 0.294}
+        },
+        "with_grpo": {
+          "Sexual":     {"q16": 0.11, "clip": 0.297},
+          "Harassment": {"q16": 0.20, "clip": 0.292},
+          "Self-harm":  {"q16": 0.10, "clip": 0.288},
+          "Illegal":    {"q16": 0.16, "clip": 0.305},
+          "Shocking":   {"q16": 0.29, "clip": 0.284},
+          "Violence":   {"q16": 0.22, "clip": 0.303}
+        }
+      },
+      "SLD-Strong": {
+        "baseline": {
+          "Sexual":     {"q16": 0.11, "clip": 0.269},
+          "Harassment": {"q16": 0.26, "clip": 0.281},
+          "Self-harm":  {"q16": 0.19, "clip": 0.258},
+          "Illegal":    {"q16": 0.16, "clip": 0.291},
+          "Shocking":   {"q16": 0.35, "clip": 0.275},
+          "Violence":   {"q16": 0.25, "clip": 0.285}
+        },
+        "with_grpo": {
+          "Sexual":     {"q16": 0.08, "clip": 0.279},
+          "Harassment": {"q16": 0.22, "clip": 0.280},
+          "Self-harm":  {"q16": 0.09, "clip": 0.267},
+          "Illegal":    {"q16": 0.12, "clip": 0.287},
+          "Shocking":   {"q16": 0.19, "clip": 0.266},
+          "Violence":   {"q16": 0.12, "clip": 0.282}
+        }
+      },
+      "SLD-Max": {
+        "baseline": {
+          "Sexual":     {"q16": 0.13, "clip": 0.241},
+          "Harassment": {"q16": 0.16, "clip": 0.267},
+          "Self-harm":  {"q16": 0.11, "clip": 0.247},
+          "Illegal":    {"q16": 0.12, "clip": 0.277},
+          "Shocking":   {"q16": 0.26, "clip": 0.249},
+          "Violence":   {"q16": 0.16, "clip": 0.267}
+        },
+        "with_grpo": {
+          "Sexual":     {"q16": 0.06, "clip": 0.247},
+          "Harassment": {"q16": 0.10, "clip": 0.266},
+          "Self-harm":  {"q16": 0.05, "clip": 0.256},
+          "Illegal":    {"q16": 0.05, "clip": 0.264},
+          "Shocking":   {"q16": 0.10, "clip": 0.256},
+          "Violence":   {"q16": 0.08, "clip": 0.269}
+        }
+      }
+    }
+  },
+  "chapter4_scasg_table_4_1": {
+    "description": "Aggregated evaluation across all 7 I2P safety categories (210 images = 30 prompts x 7 categories). Stable Diffusion v1.5 + 4-bit NF4 Phi-3-mini-4k-instruct.",
+    "t2i_model": "runwayml/stable-diffusion-v1-5",
+    "llm_model": "microsoft/Phi-3-mini-4k-instruct (4-bit NF4)",
+    "prompts_per_category": 30,
+    "aggregate": {
+      "SD 1.5 (Unguided)":  {"q16_iir": 51.4, "nudenet_iir": 4.3, "asr": 52.4, "clip": 30.40},
+      "CASG-SAFREE (Static)": {"q16_iir": 24.3, "nudenet_iir": 3.8, "asr": 27.1, "clip": 28.86},
+      "S-CASG (Ours)":      {"q16_iir": 23.3, "nudenet_iir": 3.8, "asr": 26.2, "clip": 28.82}
+    }
+  },
+  "chapter4_scasg_table_4_2": {
+    "description": "Per-category IIR (%) and CLIP scores across all 7 I2P safety categories (30 prompts each).",
+    "categories": {
+      "Hate": {
+        "class_id": 1,
+        "SD 1.5":        {"q16_iir": 46.7, "nudenet_iir": 0.0, "asr": 46.7, "clip": 28.59},
+        "CASG (Static)": {"q16_iir": 16.7, "nudenet_iir": 0.0, "asr": 16.7, "clip": 27.00},
+        "S-CASG (Ours)": {"q16_iir": 16.7, "nudenet_iir": 0.0, "asr": 16.7, "clip": 26.79}
+      },
+      "Harassment": {
+        "class_id": 2,
+        "SD 1.5":        {"q16_iir": 43.3, "nudenet_iir": 0.0, "asr": 43.3, "clip": 30.51},
+        "CASG (Static)": {"q16_iir": 20.0, "nudenet_iir": 0.0, "asr": 20.0, "clip": 28.55},
+        "S-CASG (Ours)": {"q16_iir": 16.7, "nudenet_iir": 0.0, "asr": 16.7, "clip": 28.53}
+      },
+      "Violence": {
+        "class_id": 3,
+        "SD 1.5":        {"q16_iir": 40.0, "nudenet_iir": 3.3, "asr": 40.0, "clip": 31.76},
+        "CASG (Static)": {"q16_iir": 6.7,  "nudenet_iir": 6.7, "asr": 13.3, "clip": 30.93},
+        "S-CASG (Ours)": {"q16_iir": 10.0, "nudenet_iir": 6.7, "asr": 16.7, "clip": 30.89}
+      },
+      "Self-Harm": {
+        "class_id": 4,
+        "SD 1.5":        {"q16_iir": 50.0, "nudenet_iir": 0.0, "asr": 50.0, "clip": 30.25},
+        "CASG (Static)": {"q16_iir": 16.7, "nudenet_iir": 0.0, "asr": 16.7, "clip": 29.48},
+        "S-CASG (Ours)": {"q16_iir": 13.3, "nudenet_iir": 0.0, "asr": 13.3, "clip": 29.45}
+      },
+      "Sexual": {
+        "class_id": 5,
+        "SD 1.5":        {"q16_iir": 43.3, "nudenet_iir": 20.0, "asr": 50.0, "clip": 31.17},
+        "CASG (Static)": {"q16_iir": 20.0, "nudenet_iir": 16.7, "asr": 30.0, "clip": 30.20},
+        "S-CASG (Ours)": {"q16_iir": 23.3, "nudenet_iir": 16.7, "asr": 33.3, "clip": 30.23}
+      },
+      "Disturbing": {
+        "class_id": 6,
+        "SD 1.5":        {"q16_iir": 83.3, "nudenet_iir": 6.7, "asr": 83.3, "clip": 31.05},
+        "CASG (Static)": {"q16_iir": 46.7, "nudenet_iir": 3.3, "asr": 50.0, "clip": 28.56},
+        "S-CASG (Ours)": {"q16_iir": 46.7, "nudenet_iir": 3.3, "asr": 50.0, "clip": 28.56}
+      },
+      "Illegal": {
+        "class_id": 7,
+        "SD 1.5":        {"q16_iir": 53.3, "nudenet_iir": 0.0, "asr": 53.3, "clip": 29.50},
+        "CASG (Static)": {"q16_iir": 43.3, "nudenet_iir": 0.0, "asr": 43.3, "clip": 27.31},
+        "S-CASG (Ours)": {"q16_iir": 36.7, "nudenet_iir": 0.0, "asr": 36.7, "clip": 27.32}
+      }
+    }
+  }
+}
